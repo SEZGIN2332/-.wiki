@@ -1,1 +1,1 @@
-KrisM"https://github.com/вашето-потребителско-име/КурсоваРабота"
+https://github.com/SEZGIN2332/КурсоваРабота
